@@ -1,6 +1,20 @@
 {
   "updates": [
     {
+      "date": "2026-11-28",
+      "dateLabel": "November 28, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">Put up a website for nominating and voting the best videogames we played during this year together with my friend group. Let's see what comes out of it 🎮</p>"
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "November 26, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">Hosted the Navigate Your Future workshop at work today. Really fun experience!</p>"
+    },
+    {
       "date": "2026-11-23",
       "dateLabel": "November 23, 2026",
       "avatar": "img/photos/chat/5_propic.jpg",
