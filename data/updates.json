@@ -1,6 +1,13 @@
 {
   "updates": [
     {
+      "date": "2026-12-07",
+      "dateLabel": "December 7, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">Got a new 3D printer, a BambuLab P3C! Looks really good, and it's huge 🤯</p>\n            <br>\n            <a href=\"img/photos/chat/bambulab-p3c-2026-12-07.png\"><img src=\"img/photos/chat/bambulab-p3c-2026-12-07.png\" class=\"card-img\" alt=\"BambuLab P3C 3D printer on a shelving unit\"></a>"
+    },
+    {
       "date": "2026-11-28",
       "dateLabel": "November 28, 2026",
       "avatar": "img/photos/chat/5_propic.jpg",
