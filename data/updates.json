@@ -1,6 +1,13 @@
 {
   "updates": [
     {
+      "date": "2026-12-10",
+      "dateLabel": "December 10, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">I updated <a href=\"https://play.google.com/store/apps/details?id=com.fexed.checklist\">Tickfolio</a> to version 1.2 with checklist items sorting, pinned checklists and app shortcuts, live on Play Store.</p>"
+    },
+    {
       "date": "2026-12-07",
       "dateLabel": "December 7, 2026",
       "avatar": "img/photos/chat/5_propic.jpg",
