@@ -5,7 +5,7 @@
       "dateLabel": "December 12, 2026",
       "avatar": "img/photos/chat/5_propic.jpg",
       "avatarAlt": "Federico Matteoni",
-      "messageHtml": "<p class=\"small mb-0\">Altra app rilasciata: <a href=\"https://play.google.com/store/apps/details?id=dev.fexed.onthisday\">On This Day</a> vi notificherà di eventi accaduti oggi nel passato. Ispirata da un'app che fa la stessa esatta cosa ma è a pagamento. Perché pagare per due chiamate API a Wikipedia?</p>"
+      "messageHtml": "<p class=\"small mb-0\">Another app released: <a href=\"https://play.google.com/store/apps/details?id=dev.fexed.onthisday\">On This Day</a> will notify you of events that happened on this day in the past. Inspired by an app that does the exact same thing but is paid. Why pay for two API calls to Wikipedia?</p>"
     },
     {
       "date": "2026-12-10",
