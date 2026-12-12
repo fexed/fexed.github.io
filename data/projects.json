@@ -2,6 +2,27 @@
   "latestArchiveYear": 2026,
   "projects": [
     {
+      "title": "On This Day",
+      "category": "app",
+      "years": [
+        2026
+      ],
+      "description": "An Android app that sends notifications about historical events that happened on today's date.",
+      "status": "",
+      "metadata": [
+        "Android",
+        "Released 2026"
+      ],
+      "links": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=dev.fexed.onthisday"
+        }
+      ],
+      "startYear": 2026,
+      "endYear": 2026
+    },
+    {
       "title": "Tickfolio",
       "category": "app",
       "years": [
