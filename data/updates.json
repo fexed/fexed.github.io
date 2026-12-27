@@ -1,6 +1,20 @@
 {
   "updates": [
     {
+      "date": "2026-12-27",
+      "dateLabel": "December 27, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">This year I've done 117 photosets and 29549 photos. Nice.</p>"
+    },
+    {
+      "date": "2026-12-25",
+      "dateLabel": "December 25, 2026",
+      "avatar": "img/photos/chat/5_propic.jpg",
+      "avatarAlt": "Federico Matteoni",
+      "messageHtml": "<p class=\"small mb-0\">Merry Christmas! 🎄</p>"
+    },
+    {
       "date": "2026-12-12",
       "dateLabel": "December 12, 2026",
       "avatar": "img/photos/chat/5_propic.jpg",
